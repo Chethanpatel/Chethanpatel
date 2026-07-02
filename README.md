@@ -127,7 +127,7 @@ Map IPs to **ASN + geolocation entirely offline** — no per-request API calls, 
 
 - 📈 &nbsp;Scaling **offline policy evaluation** and uplift modeling for pricing decisions.
 - 🕸️ &nbsp;Sharpening **graph-based features** (Node2Vec / GraphFrames) for fraud detection.
-- 🧰 &nbsp;Growing [`ipatel`](https://pypi.org/project/ipatel/) & [`maxquery`](https://pypi.org/project/maxquery/) — issues, PRs & feedback always welcome.
+- 🧰 &nbsp;Growing [`ipatel`](https://pypi.org/project/ipatel/) — issues, PRs & feedback always welcome.
 
 > **Open to:** collaboration on open-source ML / data tooling and interesting optimization problems.
 
