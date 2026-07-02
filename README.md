@@ -116,44 +116,9 @@ Data Scientist at **Gojek (GoTo Group)** in Bengaluru, building **production ML*
 
 Map IPs to **ASN + geolocation entirely offline** — no per-request API calls, no costs, ~**5× faster** than network-bound lookups. Built for high-volume enrichment in data pipelines.
 
-</td>
-<td width="50%" valign="top">
 
-### 📦 [`maxquery`](https://pypi.org/project/maxquery/)
-**MaxCompute SQL query runner**
 
-[![PyPI](https://img.shields.io/pypi/v/maxquery?color=3775A9&label=PyPI&logo=pypi&logoColor=white&style=flat-square)](https://pypi.org/project/maxquery/)
-[![Downloads (ClickHouse)](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fsql-clickhouse.clickhouse.com%2F%3Fuser%3Ddemo%26query%3DSELECT%2520sum%2528count%2529%2520AS%2520downloads%2520FROM%2520pypi.pypi_downloads%2520WHERE%2520project%253D%2527maxquery%2527%2520FORMAT%2520JSON&query=%24.data%5B0%5D.downloads&label=downloads%20(ClickHouse)&color=FFCC01&logo=clickhouse&logoColor=black&style=flat-square)](https://clickpy.clickhouse.com/dashboard/maxquery)
-[![Downloads/month](https://static.pepy.tech/badge/maxquery/month)](https://pepy.tech/project/maxquery)
 
-Execute **MaxCompute SQL on Alibaba Cloud** from Python with a clean, scriptable interface — drop cloud queries straight into your data workflows.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎯 [`Alloc8Me`](https://alloc8me.streamlit.app)
-**College-selection recommender**
-
-[![Live App](https://img.shields.io/badge/Live%20App-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://alloc8me.streamlit.app)
-
-A **ranking-based recommendation system** that helps students shortlist and prioritize colleges — fast and interactive, built with Streamlit.
-
-</td>
-<td width="50%" valign="top">
-
-### 📄 [`resume-studio`](https://github.com/Chethanpatel/resume-studio)
-**AI-assisted resume builder**
-
-[![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://github.com/Chethanpatel/resume-studio)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://github.com/Chethanpatel/resume-studio)
-
-A clean resume builder with a live A4 preview and an **in-browser open-source LLM** that rewrites bullets — exports to PDF/DOCX/HTML/TXT.
-
-</td>
-</tr>
-</table>
 
 <!-- ====================== WORKING ON ====================== -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2F81F7,100:8A2BE2&height=2&section=header" width="100%" alt="divider" />
