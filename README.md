@@ -30,7 +30,7 @@
 <!-- ====================== IPATEL DOWNLOADS SPOTLIGHT ====================== -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2F81F7,100:8A2BE2&height=2&section=header" width="100%" alt="divider" />
 
-## 📈 `ipatel` — 40K+ downloads and climbing
+## 📈 `ipatel` — 50K+ downloads and climbing
 
 <div align="center">
 
