@@ -9,7 +9,7 @@
 
 <!-- Animated typing roles -->
 <a href="https://github.com/Chethanpatel">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2F81F7&center=true&vCenter=true&width=820&lines=Author+of+ipatel+%E2%80%94+50K%2B+downloads+on+PyPI;Building+production+ML+%50+Gojek+(GoTo+Group);Pricing+%E2%80%A2+Fraud+Detection+%E2%80%A2+Large-scale+Optimization;Make+it+correct%2C+make+it+fast%2C+make+it+open." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2F81F7&center=true&vCenter=true&width=820&lines=Author+of+ipatel+%E2%80%94+60K%2B+downloads+on+PyPI;Building+production+ML+%50+Gojek+(GoTo+Group);Pricing+%E2%80%A2+Fraud+Detection+%E2%80%A2+Large-scale+Optimization;Make+it+correct%2C+make+it+fast%2C+make+it+open." alt="Typing SVG" />
 </a>
 
 <br/><br/>
