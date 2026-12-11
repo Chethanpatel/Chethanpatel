@@ -5,7 +5,7 @@
 
 # 👋 Hi, I'm Chethan Patel
 
-### 📦 Author of [`ipatel`](https://pypi.org/project/ipatel/) — **60K+ downloads** · Data Scientist @ Gojek
+### 📦 Author of [`ipatel`](https://pypi.org/project/ipatel/) — **65K+ downloads** · Data Scientist @ Gojek
 
 <!-- Animated typing roles -->
 <a href="https://github.com/Chethanpatel">
